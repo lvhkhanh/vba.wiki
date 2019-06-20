@@ -5,6 +5,7 @@ Welcome to the vba wiki!
 * `Application.EnableEvents = False`
 * `Application.EnableAnimations = False`
 * `Application.DisplayStatusBar = False`
+* `ActiveSheet.DisplayPageBreaks = False`
 * Use `.Value2` instead of `.Value` or `.Text`
 * Avoid `Selection`, `.Select`
 * Using `With`
