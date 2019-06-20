@@ -3,3 +3,4 @@ Welcome to the vba wiki!
 * `Application.ScreenUpdating = False `
 * `Application.Calculation = xlCalculationManual `
 * `Application.EnableEvents = False`
+* Avoid Selection, .Select
