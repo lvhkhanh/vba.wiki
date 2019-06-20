@@ -4,6 +4,7 @@ Welcome to the vba wiki!
 * `Application.Calculation = xlCalculationManual `
 * `Application.EnableEvents = False`
 * `Application.EnableAnimations = False`
+* `Application.DisplayStatusBar = False`
 * Use `.Value2` instead of `.Value` or `.Text`
 * Avoid `Selection`, `.Select`
 * Using `With`
