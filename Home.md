@@ -7,6 +7,7 @@ Welcome to the vba wiki!
 * `Application.DisplayStatusBar = False`
 * `ActiveSheet.DisplayPageBreaks = False`
 * Use `.Value2` instead of `.Value` or `.Text`
+* Use `vbNullString `when comparing string, instead of `""`
 * Avoid `Selection`, `.Select`
 * Using `With`
 * Reduce processes in loop
