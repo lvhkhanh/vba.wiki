@@ -1,2 +1,3 @@
 Welcome to the vba wiki!
-* Option Explicit 
+* `Option Explicit` 
+* `Application.ScreenUpdating = False `
