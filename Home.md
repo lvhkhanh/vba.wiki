@@ -12,3 +12,6 @@ Welcome to the vba wiki!
 * Using `With`
 * Reduce processes in loop
 * Read and write batch
+
+Courses:
+* [Excel/VBA for Creative Problem Solving](https://www.coursera.org/specializations/excel-vba-creative-problem-solving)
