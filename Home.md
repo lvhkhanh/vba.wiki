@@ -1,6 +1,8 @@
 Welcome to the vba wiki!
 * Record Macro JUST for REFERENCE
+* Be careful with built-in `Application.`, `WorksheetFunction.`
 * Reduce lines dim same lines, use `:` for concatenating multi statements
+* Using `Enum`
 * Avoid `.Copy`, `.PasteSpecial`, `Application.CutCopyMode = False`
 * `Option Explicit` 
 * `Application.ScreenUpdating = False `
