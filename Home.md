@@ -1,4 +1,7 @@
 Welcome to the vba wiki!
+* Record Macro JUST for REFERENCE
+* Reduce lines dim same lines, use `:` for concatenating multi statements
+* Avoid `.Copy`, `.PasteSpecial`, `Application.CutCopyMode = False`
 * `Option Explicit` 
 * `Application.ScreenUpdating = False `
 * `Application.Calculation = xlCalculationManual `
