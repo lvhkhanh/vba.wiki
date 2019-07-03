@@ -5,6 +5,7 @@ Welcome to the vba wiki!
 * Using `Enum`
 * Avoid `.Copy`, `.PasteSpecial`, `Application.CutCopyMode = False`
 * `Option Explicit` 
+* `Application.DisplayAlerts = False`
 * `Application.ScreenUpdating = False `
 * `Application.Calculation = xlCalculationManual `
 * `Application.EnableEvents = False`
