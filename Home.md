@@ -1,4 +1,5 @@
 Welcome to the vba wiki!
+* `Option Base 1` for `Dim A(n,m)` will contains `A(1->n,1->m)` not `A(0->n,0->m)`
 * Record Macro JUST for REFERENCE
 * Be careful with built-in `Application.`, `WorksheetFunction.`
 * Reduce lines dim same lines, use `:` for concatenating multi statements
